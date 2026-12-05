@@ -1,0 +1,87 @@
+{
+  "identity_sha256": "5c191341dd40d6522561befeb752668ee8e62f1a5fffe91100ada4e9e09dfb86",
+  "payload": {
+    "amip_midmonth_sst_sha256": "388d06b45aea206c3eda982f7cf7d3020d607ed685874951d5b62dd87a6919b9",
+    "base_state": {
+      "clim_years": [
+        1971,
+        2020
+      ],
+      "kind": "climatology"
+    },
+    "base_window_sha256": "b2a458dded09cba6534a6f98f6f0eeb0c477df16db91e50b90c2f9e43483271f",
+    "block_size": 4,
+    "carrier_year": 2001,
+    "checkpoints": [
+      {
+        "bytes": 595471094,
+        "name": "cBottle-3d/training-state-000512000.checkpoint",
+        "sha256": "0f3c78a49ac331ff5fcb503f282eec02aaa75ad2df5564e2591463dc5dda930f"
+      },
+      {
+        "bytes": 595471094,
+        "name": "cBottle-3d/training-state-002048000.checkpoint",
+        "sha256": "a037294f096333a2ab9f4a73778bf5cb5600332698845fc67b6717f33ccf754f"
+      },
+      {
+        "bytes": 1786464750,
+        "name": "cBottle-3d/training-state-009856000.checkpoint",
+        "sha256": "95894e3e04e10e0e33d807b9605f33180bf1ca6feb1a79ccded23c57c40c97d1"
+      }
+    ],
+    "code_sha256": {
+      "run_worker.py": "2f2cda97d7a0a9e6e2f3031ded77558958fdecaa1ff0e9bd43c11b5623ef5ccd",
+      "runner_core.py": "919a10565dc6f3f3836e666e4243de18e8ef4371e69dc66e1ea90af3de35dcb2"
+    },
+    "input_sha256": {
+      "geometry": "278a5af1c3905fe97b130993cd529b4138215f08b39e677ffe380c23a94e2827",
+      "hpx_ocean_mask": "14f75fbcc97783f58022e1853c4ae397e37251361f4a11531ca05d45b8d8c0e4",
+      "layout_csv": "0be74543a0c711f523429e0c3736c2dc09adf3be7e75d10c2d55f53261b0808c",
+      "ocean_mask_nc": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c"
+    },
+    "modality": "ERA5",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sampler_steps": 18,
+    "sampling_path": "per_sample_latents_v1",
+    "seed_algorithm": "seed_base_plus_10000m_10b_k_v1",
+    "seed_base": 20260919,
+    "sigma_max": 200.0,
+    "time_algorithm": "strat4x6h-sha256-v1",
+    "time_seed": 20260920,
+    "variables": [
+      "t850",
+      "tpf",
+      "t2m",
+      "rlut",
+      "rsut",
+      "rsds",
+      "z500",
+      "z200",
+      "u200",
+      "msl",
+      "tcwv",
+      "sst"
+    ],
+    "versions": {
+      "cbottle": "2025.5.1",
+      "earth2studio": "0.14.0a0",
+      "numpy": "1.26.4",
+      "python": "3.12.13",
+      "torch": "2.10.0+cu128",
+      "xarray": "2026.2.0"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "assignment": [
+    {
+      "k": 0,
+      "n_units": 50,
+      "units_sha256": "9c394e517a1f21eb6f5fea016631087326341d7bf6b4cf6de21e47d0edb88d8b"
+    },
+    {
+      "k": 1,
+      "n_units": 50,
+      "units_sha256": "c57beb594df01923b3b8c378284f917846a47e072f3a200b0e1c06f7748e2a04"
+    },
+    {
+      "k": 2,
+      "n_units": 50,
+      "units_sha256": "74ebe124c0e4238f322823b988debebbc9bde163820b799937c070a246164091"
+    },
+    {
+      "k": 3,
+      "n_units": 50,
+      "units_sha256": "5d3537c34b1dd5bdddcae45d2048dca6d18c33c24b15e7d04e325b582dbba85d"
+    }
+  ],
+  "cond_ids": [
+    "base",
+    "IP04_w",
+    "IP04_c",
+    "IP13_w",
+    "IP13_c",
+    "zero",
+    "unif_p2",
+    "unif_m2",
+    "ATL36_w1",
+    "ATL36_c1"
+  ],
+  "config_sha256": "8908d79df55bbf44c827f830ef998ffa3ebce53dac9546650f2f7353cedca21f",
+  "config_snapshot": "config_20260919T170911Z.json",
+  "epoch": 1789837759.573111,
+  "launch_no": 5,
+  "launch_utc": "20260919T170911Z",
+  "months": [
+    1,
+    4,
+    7,
+    10
+  ],
+  "n_blocks": 5,
+  "n_workers": 4,
+  "proc_start_time_note": "field 22 (starttime) of /proc/<pid>/stat on Linux; null on platforms without /proc",
+  "schema": "launch_record_v1",
+  "units_total": 200,
+  "utc": "2026-09-19T17:09:19Z",
+  "workers": [
+    {
+      "gpu": 4,
+      "k": 0,
+      "pid": 580199,
+      "proc_start_time": 1468642288
+    },
+    {
+      "gpu": 5,
+      "k": 1,
+      "pid": 580200,
+      "proc_start_time": 1468642288
+    },
+    {
+      "gpu": 6,
+      "k": 2,
+      "pid": 580201,
+      "proc_start_time": 1468642288
+    },
+    {
+      "gpu": 7,
+      "k": 3,
+      "pid": 580202,
+      "proc_start_time": 1468642289
+    }
+  ]
+}

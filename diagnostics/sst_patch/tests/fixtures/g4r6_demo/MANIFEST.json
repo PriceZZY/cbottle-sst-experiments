@@ -1,0 +1,143 @@
+{
+  "batch_id": "5890e993cee6cdfa26c35dd5fc7b0027813d6f95e2c1b31974238cc4ba48f9d3",
+  "code_sha256": "7837d86b37ade9684a46c8bb864d192efca6b574e07243b7dd89deaf44d042be",
+  "complete": true,
+  "created_utc": "2026-09-19T14:02:39Z",
+  "exploratory": false,
+  "files": {
+    "fig9_extras.png": {
+      "bytes": 531683,
+      "sha256": "7a084cd8cecf89bb3ed5213756f5fb7c53c26b3274ae1795d93a49ab06d57960"
+    },
+    "fig9_t2m.png": {
+      "bytes": 400283,
+      "sha256": "5d205a6a3a61dc012bc4c0cdde7c69e8d3b789f8b6995617fe587d6d8abc85b2"
+    },
+    "fig9_unsmoothed.png": {
+      "bytes": 541454,
+      "sha256": "3ffeb6ef53af0f06af05fbfdac6ce9c5ec7671f6ea289bb4aff7d24dc88baa8b"
+    },
+    "figure_log.json": {
+      "bytes": 26024,
+      "sha256": "2111822a99084d5741e11925b0818d194622c162488e7420a7b947f4b8e5cbcd"
+    },
+    "resp_IP01_a2_ANN_t2m_perpatch.png": {
+      "bytes": 328575,
+      "sha256": "a1604a909f0755b529f4770766c38a5f5b7dcf448c94bb92b09ac0115fa3653a"
+    },
+    "resp_IP01_a2_ANN_t850_perpatch.png": {
+      "bytes": 313093,
+      "sha256": "6aa5314d0c8575414a2950304306a66c53d0349c6e7ab8274559b406c28f7dad"
+    },
+    "resp_IP01_a2_ANN_tpf_perpatch.png": {
+      "bytes": 486750,
+      "sha256": "3ec6dfd6930425bbfa2fa7f0e52e9ae0d56e9b1d7c0013fe8e8cd48137df831f"
+    },
+    "resp_IP01_a2_DJF_t2m_perpatch.png": {
+      "bytes": 367118,
+      "sha256": "39b2eb2d2b504b1922c0485795f59932a1d4bdc9cbe89285b6ec496fb05c45b0"
+    },
+    "resp_IP01_a2_DJF_t850_perpatch.png": {
+      "bytes": 333609,
+      "sha256": "d769b9b0c1a0ce06dbdddc4c2a421e2c64dd6e51bb25b2a7aab417dc8bac2ddb"
+    },
+    "resp_IP01_a2_DJF_tpf_perpatch.png": {
+      "bytes": 726101,
+      "sha256": "7f5aab07372c721535bddbfad538625c06257d09b3e88574c1215057e4592631"
+    },
+    "resp_IP01_a2_JJA_t2m_perpatch.png": {
+      "bytes": 368843,
+      "sha256": "2bcd680132ddba307de486200dbcb0737d513bcab3c61dc29c5b8a2b8eda5885"
+    },
+    "resp_IP01_a2_JJA_t850_perpatch.png": {
+      "bytes": 335519,
+      "sha256": "658325d93797e67a305b0a8268837ac30a591390adb308a6031704a02a81a169"
+    },
+    "resp_IP01_a2_JJA_tpf_perpatch.png": {
+      "bytes": 731961,
+      "sha256": "8d810c5fa1392b7c7dfd3aabe5f268ae3fe6647e98ad5317a1b2fa54c7281529"
+    },
+    "resp_IP05_a2_ANN_t2m_perpatch.png": {
+      "bytes": 305498,
+      "sha256": "d2532befa4bb3f0ac4454f75c7064f3bde4225970beee31c3a2540e459c3cb25"
+    },
+    "resp_IP05_a2_ANN_t850_perpatch.png": {
+      "bytes": 307296,
+      "sha256": "4dc52883d23ec3fd550aeb4f6fffbf44b4824a65d3e28ee2dab978e71347bc68"
+    },
+    "resp_IP05_a2_ANN_tpf_perpatch.png": {
+      "bytes": 391451,
+      "sha256": "1738b457f549a3f090a4e406662b2cd70fc56d66b85adf04e92d6ef960deed51"
+    },
+    "resp_IP05_a2_DJF_t2m_perpatch.png": {
+      "bytes": 331084,
+      "sha256": "36ac75974f5875f57ab6bbe904124acefde320b20602a99709136548b979db49"
+    },
+    "resp_IP05_a2_DJF_t850_perpatch.png": {
+      "bytes": 321486,
+      "sha256": "66144b3b46c542e039c19ac25398af6787c00c4c0547394c7748978a4b2ae03f"
+    },
+    "resp_IP05_a2_DJF_tpf_perpatch.png": {
+      "bytes": 508245,
+      "sha256": "f183fc0ce8e7c1b308d71c9491283673590e142a868a64c4af02f94fd3abd03d"
+    },
+    "resp_IP05_a2_JJA_t2m_perpatch.png": {
+      "bytes": 334074,
+      "sha256": "d65a66a2ff33b8b04cff0f501d1f15c969cd7b0477ca6763b661ea2235f02fd6"
+    },
+    "resp_IP05_a2_JJA_t850_perpatch.png": {
+      "bytes": 319288,
+      "sha256": "28ab2bfc6ec76087ca8f535fbd8d7bbcb487a4e7ce4837e1ba2dd158a7f0f51a"
+    },
+    "resp_IP05_a2_JJA_tpf_perpatch.png": {
+      "bytes": 510476,
+      "sha256": "43530ec6a7a9e2bc54d9bd9eda05f3e611d1ab86bca43cdcdcf0d4dd2c8acf87"
+    },
+    "resp_UNIF_a2_ANN_t2m_perK.png": {
+      "bytes": 268407,
+      "sha256": "8bf9c7c1b893673a047aebb4ce97d8b93c5e7f19a98848bcd11e6d82fa655be0"
+    },
+    "resp_UNIF_a2_ANN_tpf_perK.png": {
+      "bytes": 301534,
+      "sha256": "5b4f56c3b5246361cd243435b360784b9c3dd5506a9adedadaa1e9f80660a75a"
+    },
+    "resp_UNIF_a2_DJF_t2m_perK.png": {
+      "bytes": 267694,
+      "sha256": "203b7eb7f127c4d10ede229766bd3ae687f09a95ac441b1f131d0a866d7e25cd"
+    },
+    "resp_UNIF_a2_DJF_tpf_perK.png": {
+      "bytes": 321187,
+      "sha256": "2bf10cc8100883825dd6f3e81249e1990e7e0a3a75567ef6a8ee173a13ba1901"
+    },
+    "resp_UNIF_a2_JJA_t2m_perK.png": {
+      "bytes": 267445,
+      "sha256": "a5d0bfc875bebb0eee02d4d5bfe6eab051958d9d1a8b6f1fef59bcf57a08e6f2"
+    },
+    "resp_UNIF_a2_JJA_tpf_perK.png": {
+      "bytes": 321215,
+      "sha256": "a48d1ab7f5782184da701f50cc436f28e7ad58c68af02e425bb4fd192feab007"
+    }
+  },
+  "parameters": {
+    "resp_norm": null,
+    "response_maps": "IP01_a2,IP05_a2",
+    "seasons": [
+      "DJF",
+      "JJA",
+      "ANN"
+    ],
+    "uniform_maps": true,
+    "vars": [
+      "t850",
+      "tpf",
+      "t2m"
+    ]
+  },
+  "seasons_missing_months": {},
+  "stage": "figures",
+  "tool": "sst_patch/make_figures.py",
+  "upstream": {
+    "batch_id": "a90c4590d88f569c044dd59da3750ce3b69af239d5681a3d40bde39243cfbf26",
+    "stage": "analysis"
+  }
+}

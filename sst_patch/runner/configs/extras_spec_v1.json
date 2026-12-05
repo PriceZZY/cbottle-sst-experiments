@@ -1,0 +1,11 @@
+[
+  {"cond_id": "zero", "kind": "zero", "amp": 0.0, "pair_id": null},
+  {"cond_id": "unif_p2", "kind": "uniform", "amp": 2.0, "pair_id": "unif_a2", "region": "global_ocean"},
+  {"cond_id": "unif_m2", "kind": "uniform", "amp": -2.0, "pair_id": "unif_a2", "region": "global_ocean"},
+  {"cond_id": "IP13_w1", "kind": "patch_amp", "amp": 1.0, "pair_id": "IP13_a1", "patch_id": "IP13"},
+  {"cond_id": "IP13_c1", "kind": "patch_amp", "amp": -1.0, "pair_id": "IP13_a1", "patch_id": "IP13"},
+  {"cond_id": "IP04_w1", "kind": "patch_amp", "amp": 1.0, "pair_id": "IP04_a1", "patch_id": "IP04"},
+  {"cond_id": "IP04_c1", "kind": "patch_amp", "amp": -1.0, "pair_id": "IP04_a1", "patch_id": "IP04"},
+  {"cond_id": "sum_IP13_ATL36_w", "kind": "patch_sum", "amp": 2.0, "pair_id": "sum_IP13_ATL36_a2", "members": ["IP13", "ATL36"]},
+  {"cond_id": "sum_IP13_ATL36_c", "kind": "patch_sum", "amp": -2.0, "pair_id": "sum_IP13_ATL36_a2", "members": ["IP13", "ATL36"]}
+]

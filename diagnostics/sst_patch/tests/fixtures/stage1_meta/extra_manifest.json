@@ -1,0 +1,176 @@
+{
+  "conditions": [
+    {
+      "amp": 0.0,
+      "cond_id": "zero",
+      "filename": "dsst_zero.nc",
+      "kind": "zero",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": 0.0,
+      "pair_id": null,
+      "patch_id": null,
+      "recipe": "zero: dsst = 0 everywhere (amp must be 0)",
+      "region": null,
+      "sha256": "860338d6859ee10bc7e43720bd8eebf98d747168bd8233fb9b6bb66f13c2e910"
+    },
+    {
+      "amp": 2.0,
+      "cond_id": "unif_p2",
+      "filename": "dsst_unif_p2.nc",
+      "kind": "uniform",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": 2.0,
+      "pair_id": "unif_a2",
+      "patch_id": null,
+      "recipe": "uniform: dsst = amp * ocean_mask, region 'global_ocean', amp +2 K",
+      "region": "global_ocean",
+      "sha256": "1150e8202ab1623c31d26c2f3006cd285fc9bbe3a321fb7775a39efb44975389"
+    },
+    {
+      "amp": -2.0,
+      "cond_id": "unif_m2",
+      "filename": "dsst_unif_m2.nc",
+      "kind": "uniform",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": -2.0,
+      "pair_id": "unif_a2",
+      "patch_id": null,
+      "recipe": "uniform: dsst = amp * ocean_mask, region 'global_ocean', amp -2 K",
+      "region": "global_ocean",
+      "sha256": "0f27e6346fdc03a26ded998dc1824fb12f19f77dd69c64cd51294e9196103f32"
+    },
+    {
+      "amp": 1.0,
+      "cond_id": "IP13_w1",
+      "filename": "dsst_IP13_w1.nc",
+      "kind": "patch_amp",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": 0.03230954998059675,
+      "pair_id": "IP13_a1",
+      "patch_id": "IP13",
+      "recipe": "patch_amp: patchlib.patch_field(patch 'IP13' of the layout csv, amp +1 K, frozen ocean mask)",
+      "region": null,
+      "sha256": "e79f62f7bdb296b4d7a78f1beab2ccfdca8a7b4383b240716c79c4415d6ebff9"
+    },
+    {
+      "amp": -1.0,
+      "cond_id": "IP13_c1",
+      "filename": "dsst_IP13_c1.nc",
+      "kind": "patch_amp",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": -0.03230954998059675,
+      "pair_id": "IP13_a1",
+      "patch_id": "IP13",
+      "recipe": "patch_amp: patchlib.patch_field(patch 'IP13' of the layout csv, amp -1 K, frozen ocean mask)",
+      "region": null,
+      "sha256": "2bd2b4fc71ec628c02251d19bac6575935cf8a07df2bce6e44d4a865738960c2"
+    },
+    {
+      "amp": 1.0,
+      "cond_id": "IP04_w1",
+      "filename": "dsst_IP04_w1.nc",
+      "kind": "patch_amp",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": 0.030796895141731805,
+      "pair_id": "IP04_a1",
+      "patch_id": "IP04",
+      "recipe": "patch_amp: patchlib.patch_field(patch 'IP04' of the layout csv, amp +1 K, frozen ocean mask)",
+      "region": null,
+      "sha256": "3933de4af0d208b2786541615e62d98f52e17d12c647824c84b4a0865a41eb6d"
+    },
+    {
+      "amp": -1.0,
+      "cond_id": "IP04_c1",
+      "filename": "dsst_IP04_c1.nc",
+      "kind": "patch_amp",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": -0.030796895141731805,
+      "pair_id": "IP04_a1",
+      "patch_id": "IP04",
+      "recipe": "patch_amp: patchlib.patch_field(patch 'IP04' of the layout csv, amp -1 K, frozen ocean mask)",
+      "region": null,
+      "sha256": "4db0325431405388025dd6034ed0834f38d555a2d76e84fac696d4c98a82d346"
+    },
+    {
+      "amp": 2.0,
+      "cond_id": "sum_IP13_ATL36_w",
+      "filename": "dsst_sum_IP13_ATL36_w.nc",
+      "kind": "patch_sum",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": [
+        "IP13",
+        "ATL36"
+      ],
+      "ocean_mean_dsst_K": 0.10306389551165383,
+      "pair_id": "sum_IP13_ATL36_a2",
+      "patch_id": null,
+      "recipe": "patch_sum: sum of patchlib.patch_field(patch m, amp +2 K) for members ['IP13', 'ATL36'] (supports checked disjoint)",
+      "region": null,
+      "sha256": "ffa1087c1a313b658e50979d486010ea8d8798238d3e7c3c28d140b122008029"
+    },
+    {
+      "amp": -2.0,
+      "cond_id": "sum_IP13_ATL36_c",
+      "filename": "dsst_sum_IP13_ATL36_c.nc",
+      "kind": "patch_sum",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": [
+        "IP13",
+        "ATL36"
+      ],
+      "ocean_mean_dsst_K": -0.10306389551165383,
+      "pair_id": "sum_IP13_ATL36_a2",
+      "patch_id": null,
+      "recipe": "patch_sum: sum of patchlib.patch_field(patch m, amp -2 K) for members ['IP13', 'ATL36'] (supports checked disjoint)",
+      "region": null,
+      "sha256": "045957635e67c9dc905bafd19f3fae7141fe9e2300a4720e72789314e0175b7d"
+    },
+    {
+      "amp": 1.0,
+      "cond_id": "ATL36_w1",
+      "filename": "dsst_ATL36_w1.nc",
+      "kind": "patch_amp",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": 0.019222397775230167,
+      "pair_id": "ATL36_a1",
+      "patch_id": "ATL36",
+      "recipe": "patch_amp: patchlib.patch_field(patch 'ATL36' of the layout csv, amp +1 K, frozen ocean mask)",
+      "region": null,
+      "sha256": "995fa89e8d3937f2582c5f65edfc7051f1ef3ca6da48165cae0bb63d1f977e43"
+    },
+    {
+      "amp": -1.0,
+      "cond_id": "ATL36_c1",
+      "filename": "dsst_ATL36_c1.nc",
+      "kind": "patch_amp",
+      "mask_sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+      "members": null,
+      "ocean_mean_dsst_K": -0.019222397775230167,
+      "pair_id": "ATL36_a1",
+      "patch_id": "ATL36",
+      "recipe": "patch_amp: patchlib.patch_field(patch 'ATL36' of the layout csv, amp -1 K, frozen ocean mask)",
+      "region": null,
+      "sha256": "c8d4d8487b91e2eb5490cda70b21a06eeb5b1bc627da4e4c3558369c810a639e"
+    }
+  ],
+  "grid": {
+    "lat": "PCMDI 1-deg centers -89.5..89.5 (180)",
+    "lon": "PCMDI 1-deg centers 0.5..359.5 (360)"
+  },
+  "layout_csv": "$CBOTTLE_DATA/sst_patch_inputs/barsugli2006_fig3_layout.csv",
+  "mask": {
+    "n_ocean_cells": 42868,
+    "path": "$CBOTTLE_DATA/sst_patch_inputs/oceanonly_mask_1deg_nc3.nc",
+    "sha256": "d86db9377814f703808d040868caa9aeafe5a509d4bc35198e95c5cbe3bd7b2c",
+    "var": "ocean_mask"
+  },
+  "tool": "sst_patch/make_extra_conditions.py"
+}

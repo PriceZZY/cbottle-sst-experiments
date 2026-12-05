@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+# data and model files are kept on the group's servers, not in this repository
+*.nc
+*.npz
+*.npy
+*.zarr/
+*.pt
+*.ckpt
+*.checkpoint
+*.tar
+*.tgz
+*.png
+*.pdf

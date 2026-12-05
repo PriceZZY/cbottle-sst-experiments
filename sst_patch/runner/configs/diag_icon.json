@@ -1,0 +1,25 @@
+{
+  "run_name": "diag_icon_v2",
+  "out_root": "$CBOTTLE_DATA/sst_patch_runs/diag_icon_v2",
+  "modality": "ICON",
+  "base_state": {"kind": "climatology", "clim_years": [1971, 2020]},
+  "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "n_blocks": 4,
+  "block_size": 4,
+  "seed_base": 20260919,
+  "time_seed": 20260920,
+  "variables": ["t850", "tpf", "t2m", "rlut", "rsut", "rsds", "z500", "z200", "u200", "msl", "tcwv", "sst", "sic"],
+  "inputs": {
+    "ocean_mask_nc": "$CBOTTLE_DATA/sst_patch_inputs/oceanonly_mask_1deg_nc3.nc",
+    "layout_csv": "$CBOTTLE_DATA/sst_patch_inputs/barsugli2006_fig3_layout.csv",
+    "geometry": "$CBOTTLE_DATA/sst_patch_inputs/hpx_geometry.npz",
+    "hpx_ocean_mask": "$CBOTTLE_DATA/sst_patch_inputs/hpx_ocean_mask.npz"
+  },
+  "conditions": {
+    "patch_manifest": "$CBOTTLE_DATA/sst_patch_inputs/patches_barsugli/manifest.json",
+    "patch_ids": ["IP13", "IP04"],
+    "extra_manifest": null,
+    "extra_ids": null
+  },
+  "sampler": {"sampler_steps": 18, "sigma_max": 200.0}
+}

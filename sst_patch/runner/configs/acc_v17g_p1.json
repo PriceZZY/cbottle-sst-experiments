@@ -1,0 +1,62 @@
+{
+  "base_state": {
+    "clim_years": [
+      1971,
+      2020
+    ],
+    "kind": "climatology"
+  },
+  "block_size": 4,
+  "conditions": {
+    "extra_ids": [
+      "zero",
+      "unif_p2",
+      "unif_m2",
+      "ATL36_w1",
+      "ATL36_c1"
+    ],
+    "extra_manifest": "$CBOTTLE_DATA/sst_patch_inputs/extras_v2/extra_manifest.json",
+    "patch_ids": [
+      "IP13",
+      "IP04"
+    ],
+    "patch_manifest": "$CBOTTLE_DATA/sst_patch_inputs/patches_barsugli/manifest.json"
+  },
+  "inputs": {
+    "geometry": "$CBOTTLE_DATA/sst_patch_inputs/hpx_geometry.npz",
+    "hpx_ocean_mask": "$CBOTTLE_DATA/sst_patch_inputs/hpx_ocean_mask.npz",
+    "layout_csv": "$CBOTTLE_DATA/sst_patch_inputs/barsugli2006_fig3_layout.csv",
+    "ocean_mask_nc": "$CBOTTLE_DATA/sst_patch_inputs/oceanonly_mask_1deg_nc3.nc"
+  },
+  "modality": "ERA5",
+  "months": [
+    1,
+    4,
+    7,
+    10
+  ],
+  "n_blocks": 4,
+  "out_root": "$CBOTTLE_DATA/sst_patch_runs/acc_v17g",
+  "run_name": "acc_v17g",
+  "sampler": {
+    "sampler_steps": 18,
+    "sigma_max": 200.0
+  },
+  "seed_base": 20260919,
+  "time_seed": 20260920,
+  "variables": [
+    "t850",
+    "tpf",
+    "t2m",
+    "rlut",
+    "rsut",
+    "rsds",
+    "z500",
+    "z200",
+    "u200",
+    "msl",
+    "tcwv",
+    "sst",
+    "sic"
+  ]
+}
